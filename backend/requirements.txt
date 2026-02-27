@@ -1,0 +1,38 @@
+# AI Sheet Intelligence — Python Dependencies
+
+# FastAPI
+fastapi>=0.104.0
+uvicorn[standard]
+python-multipart
+
+# Settings & Auth
+pydantic-settings
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Database
+sqlalchemy>=2.0
+
+# LLM
+groq
+
+# Google Sheets
+gspread
+google-auth
+
+# File Processing
+pypdf
+python-docx
+Pillow
+pytesseract
+
+# PDF Generation & Charts
+reportlab
+matplotlib
+openpyxl
+
+# RAG / Embeddings
+faiss-cpu
+sentence-transformers
+numpy
